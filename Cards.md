@@ -1,7 +1,7 @@
 Current Cards:
 * [Knight](Knight)
 * [Minipekka](Minipekka)
-* [Skeleton](Skelton)
+* [Skeleton](Skeleton)
 * [Flying Machine](FlyingMachine)
 * [Wizard](Wizard)
 * [Prince](Prince)
