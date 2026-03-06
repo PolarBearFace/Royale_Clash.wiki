@@ -1,10 +1,11 @@
 Current Cards:
-* [Knight](url)
-* [Minipekka](url)
-* [Skeleton](url)
-* [Flying Machine](url)
-* [Wizard](url)
-* [Prince](url)
-* [Archers](url)
-* [Valkyrie](url)<br><br>
+* [Knight](Knight)
+* [Minipekka](Minipekka)
+* [Skeleton](Skelton)
+* [Flying Machine](FlyingMachine)
+* [Wizard](Wizard)
+* [Prince](Prince)
+* [Archers](Archers)
+* [Valkyrie](Valkyrie)
+<br><br>
 These cards are in progress, placeholder stats exist, but cannot be spawned. The cards do appear on the bottom row.
