@@ -3,7 +3,7 @@ The Minipekka is a ground unit with high damage and health stats, but is quite s
 ## Stats:
 <ul>
 <li>Health: 817</li>
-<li>Damage: 90</li>
+<li>Damage: 200</li>
 <li>Walk speed: 10</li>
 <li>Attack speed: 0.8</li>
 <li>Range: 20</li>
